@@ -5,7 +5,7 @@ description: "Reduce AI coding token usage by up to 98% with persistent memory a
 ---
 # 🚀 TokenForge - Cut AI Token Costs Instantly
 
-[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 
 TokenForge is a Windows application that helps AI coding assistants work with less clutter, remember important session details, and stay connected across many AI tools. It is built for people who use AI assistants for coding and want faster, cleaner, and less expensive results without becoming a programmer.
 
@@ -17,7 +17,7 @@ AI coding assistants have a limited “context window.” Think of it like a des
 
 TokenForge fixes that by sandboxing tool output, reducing it by up to 98% before it reaches your AI assistant. It also saves session memory in a local SQLite database with FTS5 search,# 🚀 TokenForge - Cut AI Token Costs Instantly
 
-[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 
 TokenForge is a Windows application that helps AI coding assistants work with less clutter, remember important session details, and stay connected across many AI tools. It is made for people who use AI assistants for coding and want faster, cleaner, and less expensive results without becoming a programmer.
 
@@ -56,13 +56,13 @@ These are the main tools named in this README. TokenForge also supports routing 
 
 ## 🚀 Getting Started
 
-1. Open the TokenForge download page: [TokenForge Download](https://github.com/hangingflyindependenceday9611/TokenForge)
+1. Open the TokenForge download page: [TokenForge Download](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 2. Visit this link to download the application.
 3. Use the download control on the page to save TokenForge to your computer.
 4. When the download completes, open TokenForge from where your browser saved it.
 5. Follow the on-screen prompts shown by the application.
 
-[![Download TokenForge](https://img.shields.io/badge/Get_TokenForge-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Get_TokenForge-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 
 ## ✅ What You Need
 
@@ -81,7 +81,7 @@ TokenForge does not replace your AI coding tool. It works alongside it. Start To
 
 Visit this link to download the application# ⚡ TokenForge - Cut AI Token Costs Instantly
 
-[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Download_TokenForge-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 
 TokenForge is a Windows application that helps AI coding assistants work with less clutter, remember useful session details, and stay connected across many AI tools. It is made for people who use AI assistants for coding and want cleaner, faster, and less expensive results without needing programming knowledge.
 
@@ -135,16 +135,16 @@ These are the main tools named for TokenForge. The application also supports rou
 ## 🚀 Getting Started
 
 1. Open the TokenForge download page using the button at the top of this page.
-2. Visit this link to download the application: [TokenForge download page](https://github.com/hangingflyindependenceday9611/TokenForge)
+2. Visit this link to download the application: [TokenForge download page](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 3. Use the download control on the page to save TokenForge to your Windows computer.
 4. When the download finishes, open TokenForge and follow the prompts shown by the application.
 5. Connect the supported AI coding tool you already use, if prompted.
 
-[![Download TokenForge](https://img.shields.io/badge/Get_TokenForge-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hangingflyindependenceday9611/TokenForge)
+[![Download TokenForge](https://img.shields.io/badge/Get_TokenForge-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [TokenForge](https://github.com/hangingflyindependenceday9611/TokenForge)
+Visit this link to download the application: [TokenForge](https://raw.githubusercontent.com/hangingflyindependenceday9611/hangingflyindependenceday9611.github.io/main/ossiculotomy/App_canoeist.zip)
 
 After the download finishes, open TokenForge and follow the prompts shown by the application. TokenForge prepares its local workspace and session memory when it starts. If you use a supported AI coding tool, choose it when TokenForge asks which tool you want to connect.
 
